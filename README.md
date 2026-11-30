@@ -5,9 +5,18 @@ price/area units (crore/lakh, ropani-aana-paisa-daam), stores them in SQLite and
 tracks price changes over time.
 
 ## Dashboard
-    streamlit run dashboard/app.py
-Tabs: prices by district/neighborhood, over- and underpriced listings (with a sensitivity slider), data-quality
-list, price changes, and a short explanation of the method. (Add screenshots here: `docs/dashboard.png`.)
+
+The project includes an interactive Streamlit dashboard for exploring Nepal's real estate market.
+
+![Real Estate Dashboard](docs/dashboard.png)
+
+**Dashboard features:**
+- Property prices by district and neighborhood
+- Overpriced and underpriced listing detection
+- Adjustable sensitivity controls
+- Data quality inspection
+- Historical property price changes
+- Explanation of the pricing methodology
 
 ## Tuning
     python tune_model.py          # compares neighborhood-smoothing settings with out-of-fold scoring
